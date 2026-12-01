@@ -23,10 +23,11 @@ app ──env.AI.run()──▶ Prompter ──reserve──▶ Ledger (one Dura
 | App | Guaranteed share (neurons a day) |
 |---|---|
 | cold-gas | 2,800 |
-| chalk-talk | 2,500 |
+| chalk-talk | 1,500 |
 | hearth | 1,500 |
 | kin | 1,250 |
 | metaphases | 1,250 |
+| madrox | 1,000 |
 | playbill | 200 (search copy drafts, over HTTP) |
 | **Cap** | **9,500** of the 10,000 allowance |
 
